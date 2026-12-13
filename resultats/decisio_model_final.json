@@ -1,0 +1,12 @@
+{
+  "model_final": "Random Forest",
+  "hiperparametres": {
+    "max_features": 0.2,
+    "min_samples_leaf": 20
+  },
+  "mae_cv": 7.821010786270317,
+  "millor_baseline": "B3 · suavitzat exponencial",
+  "mae_cv_millor_baseline": 7.9572150378770345,
+  "plecs_guanyats_baseline": 5,
+  "criteri": "mínim MAE mitjà en CV temporal (5 plecs anuals 2020-2024); més simple si la diferència < 0,05; ha de guanyar la millor baseline en la majoria de plecs"
+}
